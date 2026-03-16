@@ -77,7 +77,7 @@ export default function PropertyCard({ property }: PropertyCardProps) {
           {property.title}
         </h3>
 
-        <p className="text-gray-600 mb-4 line-clamp-2">
+        <p className="text-gray-600 mb-4 line-clamp-4">
           {property.description}
         </p>
 

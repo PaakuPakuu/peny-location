@@ -6,7 +6,10 @@ export default function ContactPage() {
   return (
     <>
       <Header />
-      <main className="min-h-screen pt-12" style={{ backgroundColor: "#f5f5ef" }}>
+      <main
+        className="min-h-screen pt-12"
+        style={{ backgroundColor: "#f5f5ef" }}
+      >
         {/* Hero Section */}
         <section className="px-4 sm:px-6 lg:px-8 pb-16">
           <div className="max-w-7xl mx-auto text-center">
@@ -137,7 +140,10 @@ export default function ContactPage() {
                 </div>
 
                 {/* Info Card */}
-                <div className="bg-accent/30 rounded-2xl p-8">
+                <div
+                  className="bg-accent/30 rounded-2xl p-8"
+                  style={{ backgroundColor: "#e4dc9e" }}
+                >
                   <h3 className="text-xl font-bold text-foreground mb-4">
                     Pourquoi nous choisir ?
                   </h3>

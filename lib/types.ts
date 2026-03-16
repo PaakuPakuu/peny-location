@@ -14,6 +14,7 @@ export interface Property {
     nearbyPlaces: { name: string; distance: string }[];
   };
   images: string[];
-  price?: number;
+  monthlyRent?: number;
   available: boolean;
+  requirements?: string[];
 }

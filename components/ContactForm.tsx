@@ -1,6 +1,11 @@
 "use client";
 
 import { useState } from "react";
+import { getAllProperties } from "@/lib/data/properties";
+
+const availableProperties = getAllProperties().filter(
+  (property) => property.available,
+);
 
 export default function ContactForm() {
   const [formData, setFormData] = useState({
@@ -11,7 +16,7 @@ export default function ContactForm() {
     message: "",
   });
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = (e: React.SubmitEvent) => {
     e.preventDefault();
     // No action configured as requested
     console.log("Form data:", formData);
@@ -27,6 +32,10 @@ export default function ContactForm() {
       [e.target.name]: e.target.value,
     });
   };
+
+  const selectedProperty = availableProperties.find(
+    (property) => property.slug === formData.property,
+  );
 
   return (
     <form onSubmit={handleSubmit} className="space-y-6">
@@ -105,9 +114,24 @@ export default function ContactForm() {
           className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent transition-all outline-none bg-white"
         >
           <option value="">Sélectionnez un bien</option>
-          <option value="maison-bois">Maison Bois Neuve</option>
-          <option value="appartement">Appartement Neuf avec Balcon</option>
+          {availableProperties.map((property) => (
+            <option key={property.id} value={property.slug}>
+              {property.title}
+            </option>
+          ))}
         </select>
+        {selectedProperty?.requirements?.length ? (
+          <div className="mt-4 p-4 rounded-lg bg-accent/30 border border-primary/20">
+            <p className="text-sm font-semibold text-foreground mb-2">
+              Conditions pour ce bien
+            </p>
+            <ul className="space-y-1 text-sm text-gray-700">
+              {selectedProperty.requirements.map((requirement) => (
+                <li key={requirement}>• {requirement}</li>
+              ))}
+            </ul>
+          </div>
+        ) : null}
       </div>
 
       {/* Message */}

@@ -107,7 +107,7 @@ export default async function PropertyPage({ params }: PropertyPageProps) {
               {/* Main Content */}
               <div className="lg:col-span-2">
                 {/* Key Stats */}
-                <div className="grid grid-cols-3 gap-6 mb-12">
+                <div className="grid grid-cols-2 gap-6 mb-12">
                   <div className="text-center p-6 bg-accent/20 rounded-xl">
                     <div className="text-3xl font-bold text-primary mb-2">
                       {property.surface}m²
@@ -127,6 +127,12 @@ export default async function PropertyPage({ params }: PropertyPageProps) {
                       {property.type}
                     </div>
                     <div className="text-sm text-gray-600">Type</div>
+                  </div>
+                  <div className="text-center p-6 bg-accent/20 rounded-xl">
+                    <div className="text-3xl font-bold text-primary mb-2">
+                      {property.monthlyRent}€
+                    </div>
+                    <div className="text-sm text-gray-600">Loyer</div>
                   </div>
                 </div>
 

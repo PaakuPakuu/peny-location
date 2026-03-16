@@ -6,10 +6,11 @@ export const properties: Property[] = [
     slug: "maison-bois-finistere",
     title: "Maison Bois Neuve",
     type: "maison",
-    surface: 50,
+    surface: 49,
     bedrooms: 2,
+    monthlyRent: 500,
     description:
-      "Magnifique maison bois neuve de 50m², alliant confort moderne et charme naturel. Située dans le Finistère, cette propriété offre un cadre de vie paisible à proximité de la mer.",
+      "Magnifique maison bois neuve de 49m², alliant confort moderne et charme naturel. Située dans le Finistère, cette propriété offre un cadre de vie paisible à proximité de la mer.",
     features: [
       "Construction neuve",
       "Jardin privé de 500m²",
@@ -34,6 +35,9 @@ export const properties: Property[] = [
       "/images/app4.png",
     ],
     available: true,
+    requirements: [
+      "Garant(s) demandé(s) avec revenu(s) minimum (combinés) : 2300€",
+    ],
   },
   {
     id: "2",
@@ -42,8 +46,9 @@ export const properties: Property[] = [
     type: "appartement",
     surface: 42,
     bedrooms: 1,
+    monthlyRent: 450,
     description:
-      "Superbe appartement neuf au 1er étage de 42m². Lumineux et moderne, il dispose d'une grande chambre et d'un balcon agréable. Accès privilégié à un bois aménagé de 3 hectares.",
+      "Superbe appartement neuf au 1er étage de 42m². Lumineux et moderne, il dispose d'une grande chambre et d'un balcon agréable. Square verdoyant au pied de l’immeuble.",
     features: [
       "Construction neuve",
       "1er étage",
@@ -59,7 +64,7 @@ export const properties: Property[] = [
       region: "Bretagne",
       nearbyPlaces: [
         { name: "Commodités", distance: "30-50m" },
-        { name: "Bois aménagé", distance: "Accès direct" },
+        { name: "Chemins boisés", distance: "300m" },
       ],
     },
     images: [
@@ -69,6 +74,7 @@ export const properties: Property[] = [
       "/images/app3.png",
     ],
     available: true,
+    requirements: ["Revenu minimum conseillé : 1800€"],
   },
 ];
 
